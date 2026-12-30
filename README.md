@@ -1,8 +1,9 @@
-# 💻 Lívia Celestino
+# Oi, eu sou Ana Lívia 👋
 
-**`Estudante de Computação`**
+Estudante de Computação na Universidade Federal de Campina Grande - UFCG.
 
-Me chamo Ana Lívia Costa Celestino Santos, tenho 22 anos e sou natural da Paraíba. Concluí o ensino médio no IFPB, com o curso técnico em informática. Atualmente, estou cursando Ciência da Computação na UFCG.
+## Contato
+[LinkedIn](www.linkedin.com/in/ana-livia-celestino) · [e-mail](analiviacelestino09@gmail.com)
 
 ---
 
@@ -93,4 +94,3 @@ Me chamo Ana Lívia Costa Celestino Santos, tenho 22 anos e sou natural da Para�
 <br/>
 <br/>
 
-</p>
