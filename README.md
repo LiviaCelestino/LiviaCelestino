@@ -1,6 +1,6 @@
-# 👩🏻‍💻 Lívia Celestino
+# 💻 Lívia Celestino
 
-**`Desenvolvedora FullStack`**
+**`Estudante de Computação`**
 
 Me chamo Ana Lívia Costa Celestino Santos, tenho 22 anos e sou natural da Paraíba. Concluí o ensino médio no IFPB, com o curso técnico em informática. Atualmente, estou cursando Ciência da Computação na UFCG.
 
